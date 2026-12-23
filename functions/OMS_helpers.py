@@ -2,11 +2,7 @@ import sinabs.layers as sl
 import torch
 import torch.nn as nn
 import os
-import cv2
-import matplotlib
 import numpy as np
-
-matplotlib.use('TkAgg')
 
 
 
